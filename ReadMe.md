@@ -1,7 +1,7 @@
 
 name of the repository  :  spring-cloud-alibaba
 
-commit number           :  2,580 commits
+commit number           :  0 commits
 
 last_commit             :  16-11-2024
 
@@ -11,27 +11,27 @@ branches                :  14 branches (including master, 2020.0, greenwich, fin
 
 default branch          :  master
      
-contributor numbers     :  189
+contributor numbers     :  0
 
-release                 :  42
+release                 :  0
 
-watcher                 :  969
+watcher                 :  0
 
-stars                   :  28k
+stars                   :  0
 
-Number of Forks         :  8.3k
+Number of Forks         :  0
 
-size of the project     :  951 LOC
+size of the project     :  0
 
 home page               :  https://github.com/alibaba/spring-cloud-alibaba
 
-total_issues            :  2,398
+total_issues            :  0
 
-open_issues             :  276
+open_issues             :  0
 
-total_pull_request      :  1,471
+total_pull_request      :  0
 
-open_pull_request       :  30
+open_pull_request       :  0
 
 archived                :  No
 
